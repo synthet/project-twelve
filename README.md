@@ -1,4 +1,6 @@
-# ProjectTwelve - Unity 2D Sandbox Prototype
+<img src="Branding/icon-256.png" width="96" height="96" alt="Project Twelve icon">
+
+# Project Twelve
 
 A Unity C# project for prototyping a Terraria-like 2D sandbox with chunked world data, procedural terrain generation, chunk-local rendering, and basic tile editing.
 
